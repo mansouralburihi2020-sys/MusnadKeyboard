@@ -20,7 +20,11 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
-
+      - name: Setup Gradle Wrapper if missing
+        run: |
+          if [ ! -f gradlew ]; then
+            gradle wrapper --gradle-version 8.4  --distribution-type bin
+          fi
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
