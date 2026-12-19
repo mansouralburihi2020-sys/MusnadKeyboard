@@ -1,4 +1,4 @@
-name: Build Musnad Keyboard APK
+name: Build Musnad Keyboard APk
 
 on:
   workflow_dispatch:
